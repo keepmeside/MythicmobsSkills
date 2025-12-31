@@ -1,0 +1,66 @@
+[
+  {
+    "id": "1765736628059",
+    "timestamp": 1765736628059,
+    "query": "User Last Query Info",
+    "generatedYaml": "FireStormMain:\n  Cooldown: 10\n  Skills:\n    - skill{s=FireStorm_CircleIndicator} @target\n    - delay 10\n    - skill{s=FireStorm_RainLoop} @target\n\nFireStorm_CircleIndicator:\n  Skills:\n    - orbital{v=20;onTick=FireStorm_CircleParticles;duration=100;radius=1.5;yOffset=2.5;points=20;interval=1} @target\n\nFireStorm_CircleParticles:\n  Skills:\n    - effect:particles{p=FLAME;a=2;speed=0} @origin\n\nFireStorm_RainLoop:\n  Skills:\n    - repeat{i=10;r=10} @target\n      - skill{s=FireStorm_SpawnProjectile} @target\n\nFireStorm_SpawnProjectile:\n  Skills:\n    - projectile{onTick=FireStorm_ProjectileTrail;onHit=FireStorm_ProjectileHit;v=8;g=0.5;i=2;d=60;hR=0.8;sB=false;sE=false;hp=true} @target{yOffset=8}\n\nFireStorm_ProjectileTrail:\n  Skills:\n    - effect:particles{p=FLAME;a=3;speed=0.05;hS=0.2;vS=0.2} @origin\n    - effect:particles{p=SMOKE_NORMAL;a=1;speed=0.02} @origin\n\nFireStorm_ProjectileHit:\n  Skills:\n    - sound{s=entity.generic.explode;v=0.5;p=1.5} @origin\n    - effect:particles{p=EXPLOSION_NORMAL;a=8;speed=0.1;hS=0.3;vS=0.3} @origin\n    - effect:particles{p=FLAME;a=15;speed=0.15;hS=0.5;vS=0.5} @origin\n    - damage{a=5} @trigger\n    - ignite{d=100} @trigger",
+    "userFeedback": "Không có mechanic này repeat{i=10;r=10}\nVà khi nhắm.\nĐã có vòng tròn nhưng nó nằm dưới chân, và không có mưa lửa",
+    "skillName": "Generated Skill",
+    "tags": "feedback bugreport"
+  },
+  {
+    "id": "1765737989301",
+    "timestamp": 1765737989301,
+    "query": "User Last Query Info",
+    "generatedYaml": "FireballSkill:\n  Skills:\n  - projectile{v=12;i=1;onTick=FireballTrail;onHit=FireballImpact;stopAtEntity=true;stopAtBlock=true;hR=0.5;vR=0.5} @Target ~onTimer:100\n\nFireballTrail:\n  Skills:\n  - particles{particle=flame;amount=8;speed=0.05;hSpread=0.2;vSpread=0.2} @origin\n  - particles{particle=smoke_large;amount=3;speed=0.02;hSpread=0.1;vSpread=0.1} @origin\n\nFireballImpact:\n  Skills:\n  - particles{particle=explosion_large;amount=1} @origin\n  - particles{particle=flame;amount=25;speed=0.3;hSpread=1.2;vSpread=1.2} @origin\n  - particles{particle=smoke_large;amount=10;speed=0.15;hSpread=0.8;vSpread=0.8} @origin\n  - damage{amount=10} @PIR{r=3}\n  - sound{s=entity.generic.explode;v=1;p=1} @origin",
+    "userFeedback": "Skill này dính đối tượng không gây sát thương",
+    "skillName": "Generated Skill",
+    "tags": "feedback bugreport"
+  },
+  {
+    "id": "1765738032892",
+    "timestamp": 1765738032892,
+    "query": "User Last Query Info",
+    "generatedYaml": "FireballSkill:\n  Skills:\n  - projectile{v=12;i=1;onTick=FireballTrail;onHit=FireballImpact;stopAtEntity=true;stopAtBlock=true;hR=0.5;vR=0.5} @Target ~onTimer:100\n\nFireballTrail:\n  Skills:\n  - particles{particle=flame;amount=8;speed=0.05;hSpread=0.2;vSpread=0.2} @origin\n  - particles{particle=smoke_large;amount=3;speed=0.02;hSpread=0.1;vSpread=0.1} @origin\n\nFireballImpact:\n  Skills:\n  - particles{particle=explosion_large;amount=1} @origin\n  - particles{particle=flame;amount=25;speed=0.3;hSpread=1.2;vSpread=1.2} @origin\n  - particles{particle=smoke_large;amount=10;speed=0.15;hSpread=0.8;vSpread=0.8} @origin\n  - damage{amount=10} @PIR{r=3}\n  - sound{s=entity.generic.explode;v=1;p=1} @origin",
+    "userFeedback": "Skill này nó là tia lửa chứ không có dạng cầu lửa như yêu cầu. Nếu đúng thì đầu của nó phải lớn dạng quả cầu bằng lửa",
+    "skillName": "Generated Skill",
+    "tags": "feedback bugreport"
+  },
+  {
+    "id": "1765740272197",
+    "timestamp": 1765740272197,
+    "query": "User Last Query Info",
+    "generatedYaml": "Fireball:\n  Mechanics:\n    - projectile{oT=Fireball_Tick;oH=Fireball_Hit;oE=Fireball_End;v=25;i=1;hR=1;vR=1;sB=true;sE=true;md=100;hP=true;hN=true} @target\n\nFireball_Tick:\n  Mechanics:\n    - effect:particles{p=flame;a=25;s=0;hS=0.4;vS=0.4} @origin\n    - effect:particles{p=lava;a=3;s=0;hS=0.3;vS=0.3} @origin\n    - effect:particles{p=smoke_large;a=5;s=0.05;hS=0.2;vS=0.2} @origin\n\nFireball_Hit:\n  Mechanics:\n    - damage{a=10} @target\n    - effect:particles{p=flame;a=60;s=0.3;hS=1.5;vS=1.5} @origin\n    - effect:particles{p=lava;a=20;s=0.2;hS=1;vS=1} @origin\n    - effect:particles{p=smoke_large;a=30;s=0.1;hS=1.2;vS=1.2} @origin\n    - effect:sound{s=entity.generic.explode;v=1;p=0.8} @origin\n    - damage{a=5} @EntitiesInRadius{r=3}\n    - potion{t=FIRE;d=60;l=0} @EntitiesInRadius{r=3}\n\nFireball_End:\n  Mechanics:\n    - effect:particles{p=flame;a=40;s=0.2;hS=1;vS=1} @origin\n    - effect:particles{p=smoke_large;a=15;s=0.1;hS=0.8;vS=0.8} @origin\n    - effect:sound{s=block.fire.extinguish;v=0.8;p=1.2} @origin",
+    "userFeedback": "Sử dụng Skills: chứ làm gì có mechanic:\nbạn đã làm sai rồi",
+    "skillName": "Generated Skill",
+    "tags": "feedback bugreport"
+  },
+  {
+    "id": "1765740276980",
+    "timestamp": 1765740276980,
+    "query": "User Correction",
+    "generatedYaml": "Fireball:\n  Skills:\n    - projectile{oT=Fireball_Tick;oH=Fireball_Hit;oE=Fireball_End;v=25;i=1;hR=1;vR=1;sB=true;sE=true;md=100;hP=true;hN=true} @target\n\nFireball_Tick:\n  Skills:\n    - effect:particles{p=flame;a=25;s=0;hS=0.4;vS=0.4} @origin\n    - effect:particles{p=lava;a=3;s=0;hS=0.3;vS=0.3} @origin\n    - effect:particles{p=smoke_large;a=5;s=0.05;hS=0.2;vS=0.2} @origin\n\nFireball_Hit:\n  Skills:\n    - damage{a=10}\n    - effect:particles{p=flame;a=60;s=0.3;hS=1.5;vS=1.5} @origin\n    - effect:particles{p=lava;a=20;s=0.2;hS=1;vS=1} @origin\n    - effect:particles{p=smoke_large;a=30;s=0.1;hS=1.2;vS=1.2} @origin\n    - effect:sound{s=entity.generic.explode;v=1;p=0.8} @origin\n    - damage{a=5} @EntitiesInRadius{r=3}\n    - potion{t=FIRE;d=60;l=0} @EntitiesInRadius{r=3}\n\nFireball_End:\n  Skills:\n    - effect:particles{p=flame;a=40;s=0.2;hS=1;vS=1} @origin\n    - effect:particles{p=smoke_large;a=15;s=0.1;hS=0.8;vS=0.8} @origin\n    - effect:sound{s=block.fire.extinguish;v=0.8;p=1.2} @origin\n",
+    "userFeedback": "User explicitly corrected this output to be perfect.",
+    "skillName": "User Corrected Skill",
+    "tags": "feedback bugreport"
+  },
+  {
+    "id": "1765740601336",
+    "timestamp": 1765740601336,
+    "query": "User Correction",
+    "generatedYaml": "Fireball:\n  Skills:\n    - projectile{oT=Fireball_Tick;oH=Fireball_Hit;oE=Fireball_End;\n                 v=25;i=1;hR=1;vR=1;\n                 hE=true;hP=true;hN=true;\n                 sfo=1;syo=1.5} @forward{f=40}\n\nFireball_Tick:\n  Skills:\n    - effect:particles{p=flame;a=25;s=0;hS=0.4;vS=0.4} @origin\n    - effect:particles{p=lava;a=3;s=0;hS=0.3;vS=0.3} @origin\n    - effect:particles{p=smoke_large;a=5;s=0.05;hS=0.2;vS=0.2} @origin\n\nFireball_Hit:\n  Skills:\n    - damage{a=10} @hit\n    - ignite{d=60} @hit\n    - effect:particles{p=flame;a=60;s=0.3;hS=1.5;vS=1.5} @origin\n    - effect:particles{p=lava;a=20;s=0.2;hS=1;vS=1} @origin\n    - effect:particles{p=smoke_large;a=30;s=0.1;hS=1.2;vS=1.2} @origin\n    - effect:sound{s=entity.generic.explode;v=1;p=0.8} @origin\n    - damage{a=5} @EntitiesInRadius{r=3}\n    - ignite{d=40} @EntitiesInRadius{r=3}\n\nFireball_End:\n  Skills:\n    - effect:particles{p=flame;a=40;s=0.2;hS=1;vS=1} @origin\n    - effect:particles{p=smoke_large;a=15;s=0.1;hS=0.8;vS=0.8} @origin\n    - effect:sound{s=block.fire.extinguish;v=0.8;p=1.2} @origin\n",
+    "userFeedback": "User explicitly corrected this output to be perfect.",
+    "skillName": "User Corrected Skill",
+    "tags": "feedback bugreport"
+  },
+  {
+    "id": "1765910371340",
+    "timestamp": 1765910371340,
+    "query": "User Correction",
+    "generatedYaml": "IceBolt:\n  Skills:\n  - projectile{v=20;i=1;onTick=IceBolt_Tick;onHit=IceBolt_Hit;stopAtEntity=true;stopAtBlock=true;hR=0.5;vR=0.5;md=50} @self\n\nIceBolt_Tick:\n  Skills:\n  - effect:particles{p=snowflake;a=15;hS=0.3;vS=0.3} @origin\n  - effect:particles{p=snow_shovel;a=8;s=0.02;hS=0.2;vS=0.2} @origin\n  - effect:particles{p=cloud;a=5;hS=0.15;vS=0.15} @origin\n\nIceBolt_Hit:\n  Skills:\n  - damage{amount=8;ignoreArmor=false} @target\n  - potion{type=SLOW;duration=60;level=2} @target\n  - effect:particles{p=snowflake;a=40;s=0.1;hS=1;vS=1} @origin\n  - effect:particles{p=cloud;a=20;s=0.05;hS=0.8;vS=0.8} @origin\n  - effect:particles{p=block_crack;m=ice;a=30;s=0.15;hS=1.2;vS=0.5} @origin\n  - sound{s=block.glass.break;v=1;p=1.2} @origin\n",
+    "userFeedback": "User explicitly corrected this output to be perfect.",
+    "skillName": "User Corrected Skill",
+    "score": 5,
+    "tags": "feedback bugreport"
+  }
+]

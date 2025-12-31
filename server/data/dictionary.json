@@ -1,0 +1,3031 @@
+{
+  "mechanics": [
+    {
+      "label": "activatespawner",
+      "value": "activatespawner",
+      "type": "mechanics"
+    },
+    {
+      "label": "addtag",
+      "value": "addtag",
+      "type": "mechanics"
+    },
+    {
+      "label": "AddTrade",
+      "value": "AddTrade",
+      "type": "mechanics"
+    },
+    {
+      "label": "animatearmorstand",
+      "value": "animatearmorstand",
+      "type": "mechanics"
+    },
+    {
+      "label": "ArmAnimation",
+      "value": "ArmAnimation",
+      "type": "mechanics"
+    },
+    {
+      "label": "arrowvolley",
+      "value": "arrowvolley",
+      "type": "mechanics"
+    },
+    {
+      "label": "Atom",
+      "value": "Atom",
+      "type": "mechanics"
+    },
+    {
+      "label": "Attribute",
+      "value": "Attribute",
+      "type": "mechanics"
+    },
+    {
+      "label": "AttributeModifier",
+      "value": "AttributeModifier",
+      "type": "mechanics"
+    },
+    {
+      "label": "aura",
+      "value": "aura",
+      "type": "mechanics"
+    },
+    {
+      "label": "auraremove",
+      "value": "auraremove",
+      "type": "mechanics"
+    },
+    {
+      "label": "barcreate",
+      "value": "barcreate",
+      "type": "mechanics"
+    },
+    {
+      "label": "barremove",
+      "value": "barremove",
+      "type": "mechanics"
+    },
+    {
+      "label": "barset",
+      "value": "barset",
+      "type": "mechanics"
+    },
+    {
+      "label": "basedamage",
+      "value": "basedamage",
+      "type": "mechanics"
+    },
+    {
+      "label": "beam",
+      "value": "beam",
+      "type": "mechanics"
+    },
+    {
+      "label": "BlackScreen",
+      "value": "BlackScreen",
+      "type": "mechanics"
+    },
+    {
+      "label": "blockdestabilize",
+      "value": "blockdestabilize",
+      "type": "mechanics"
+    },
+    {
+      "label": "BlockMask",
+      "value": "BlockMask",
+      "type": "mechanics"
+    },
+    {
+      "label": "blockphysics",
+      "value": "blockphysics",
+      "type": "mechanics"
+    },
+    {
+      "label": "BlockUnmask",
+      "value": "BlockUnmask",
+      "type": "mechanics"
+    },
+    {
+      "label": "BlockWave",
+      "value": "BlockWave",
+      "type": "mechanics"
+    },
+    {
+      "label": "BloodyScreen",
+      "value": "BloodyScreen",
+      "type": "mechanics"
+    },
+    {
+      "label": "bonemeal",
+      "value": "bonemeal",
+      "type": "mechanics"
+    },
+    {
+      "label": "bossborder",
+      "value": "bossborder",
+      "type": "mechanics"
+    },
+    {
+      "label": "Bouncy",
+      "value": "Bouncy",
+      "type": "mechanics"
+    },
+    {
+      "label": "breakblock",
+      "value": "breakblock",
+      "type": "mechanics"
+    },
+    {
+      "label": "breakBlockAndGiveItem",
+      "value": "breakBlockAndGiveItem",
+      "type": "mechanics"
+    },
+    {
+      "label": "cancelevent",
+      "value": "cancelevent",
+      "type": "mechanics"
+    },
+    {
+      "label": "CancelSkill",
+      "value": "CancelSkill",
+      "type": "mechanics"
+    },
+    {
+      "label": "cast",
+      "value": "cast",
+      "type": "mechanics"
+    },
+    {
+      "label": "chain",
+      "value": "chain",
+      "type": "mechanics"
+    },
+    {
+      "label": "chainmissile",
+      "value": "chainmissile",
+      "type": "mechanics"
+    },
+    {
+      "label": "ClearExperience",
+      "value": "ClearExperience",
+      "type": "mechanics"
+    },
+    {
+      "label": "ClearExperienceLevels",
+      "value": "ClearExperienceLevels",
+      "type": "mechanics"
+    },
+    {
+      "label": "ClearTarget",
+      "value": "ClearTarget",
+      "type": "mechanics"
+    },
+    {
+      "label": "clearthreat",
+      "value": "clearthreat",
+      "type": "mechanics"
+    },
+    {
+      "label": "closeinventory",
+      "value": "closeinventory",
+      "type": "mechanics"
+    },
+    {
+      "label": "command",
+      "value": "command",
+      "type": "mechanics"
+    },
+    {
+      "label": "consume",
+      "value": "consume",
+      "type": "mechanics"
+    },
+    {
+      "label": "consumeslot",
+      "value": "consumeslot",
+      "type": "mechanics"
+    },
+    {
+      "label": "currencygive",
+      "value": "currencygive",
+      "type": "mechanics"
+    },
+    {
+      "label": "currencytake",
+      "value": "currencytake",
+      "type": "mechanics"
+    },
+    {
+      "label": "damage",
+      "value": "damage",
+      "type": "mechanics"
+    },
+    {
+      "label": "decapitate",
+      "value": "decapitate",
+      "type": "mechanics"
+    },
+    {
+      "label": "delay",
+      "value": "delay",
+      "type": "mechanics"
+    },
+    {
+      "label": "DetermineCondition",
+      "value": "DetermineCondition",
+      "type": "mechanics"
+    },
+    {
+      "label": "DirectionalVelocity",
+      "value": "DirectionalVelocity",
+      "type": "mechanics"
+    },
+    {
+      "label": "disengage",
+      "value": "disengage",
+      "type": "mechanics"
+    },
+    {
+      "label": "disguise",
+      "value": "disguise",
+      "type": "mechanics"
+    },
+    {
+      "label": "DisguiseModify",
+      "value": "DisguiseModify",
+      "type": "mechanics"
+    },
+    {
+      "label": "disguisetarget",
+      "value": "disguisetarget",
+      "type": "mechanics"
+    },
+    {
+      "label": "dismount",
+      "value": "dismount",
+      "type": "mechanics"
+    },
+    {
+      "label": "DisplayTransformation",
+      "value": "DisplayTransformation",
+      "type": "mechanics"
+    },
+    {
+      "label": "doppleganger",
+      "value": "doppleganger",
+      "type": "mechanics"
+    },
+    {
+      "label": "dropitem",
+      "value": "dropitem",
+      "type": "mechanics"
+    },
+    {
+      "label": "ejectpassenger",
+      "value": "ejectpassenger",
+      "type": "mechanics"
+    },
+    {
+      "label": "Ender",
+      "value": "Ender",
+      "type": "mechanics"
+    },
+    {
+      "label": "EnderBeam",
+      "value": "EnderBeam",
+      "type": "mechanics"
+    },
+    {
+      "label": "EnderDragonResetCrystals",
+      "value": "EnderDragonResetCrystals",
+      "type": "mechanics"
+    },
+    {
+      "label": "EnderDragonSetPhase",
+      "value": "EnderDragonSetPhase",
+      "type": "mechanics"
+    },
+    {
+      "label": "EnderDragonSetRespawnPhase",
+      "value": "EnderDragonSetRespawnPhase",
+      "type": "mechanics"
+    },
+    {
+      "label": "EnderDragonSpawnPortal",
+      "value": "EnderDragonSpawnPortal",
+      "type": "mechanics"
+    },
+    {
+      "label": "endprojectile",
+      "value": "endprojectile",
+      "type": "mechanics"
+    },
+    {
+      "label": "equip",
+      "value": "equip",
+      "type": "mechanics"
+    },
+    {
+      "label": "EquipCopy",
+      "value": "EquipCopy",
+      "type": "mechanics"
+    },
+    {
+      "label": "explosion",
+      "value": "explosion",
+      "type": "mechanics"
+    },
+    {
+      "label": "extinguish",
+      "value": "extinguish",
+      "type": "mechanics"
+    },
+    {
+      "label": "FakeExplosion",
+      "value": "FakeExplosion",
+      "type": "mechanics"
+    },
+    {
+      "label": "FakeLightning",
+      "value": "FakeLightning",
+      "type": "mechanics"
+    },
+    {
+      "label": "fawepaste",
+      "value": "fawepaste",
+      "type": "mechanics"
+    },
+    {
+      "label": "Fear",
+      "value": "Fear",
+      "type": "mechanics"
+    },
+    {
+      "label": "feed",
+      "value": "feed",
+      "type": "mechanics"
+    },
+    {
+      "label": "fillChest",
+      "value": "fillChest",
+      "type": "mechanics"
+    },
+    {
+      "label": "firework",
+      "value": "firework",
+      "type": "mechanics"
+    },
+    {
+      "label": "flames",
+      "value": "flames",
+      "type": "mechanics"
+    },
+    {
+      "label": "fly",
+      "value": "fly",
+      "type": "mechanics"
+    },
+    {
+      "label": "FollowPath",
+      "value": "FollowPath",
+      "type": "mechanics"
+    },
+    {
+      "label": "forcepull",
+      "value": "forcepull",
+      "type": "mechanics"
+    },
+    {
+      "label": "ForEach",
+      "value": "ForEach",
+      "type": "mechanics"
+    },
+    {
+      "label": "ForEachPin",
+      "value": "ForEachPin",
+      "type": "mechanics"
+    },
+    {
+      "label": "ForEachValue",
+      "value": "ForEachValue",
+      "type": "mechanics"
+    },
+    {
+      "label": "FormLine",
+      "value": "FormLine",
+      "type": "mechanics"
+    },
+    {
+      "label": "freeze",
+      "value": "freeze",
+      "type": "mechanics"
+    },
+    {
+      "label": "geyser",
+      "value": "geyser",
+      "type": "mechanics"
+    },
+    {
+      "label": "GiveExperienceLevels",
+      "value": "GiveExperienceLevels",
+      "type": "mechanics"
+    },
+    {
+      "label": "giveitem",
+      "value": "giveitem",
+      "type": "mechanics"
+    },
+    {
+      "label": "giveitemfromslot",
+      "value": "giveitemfromslot",
+      "type": "mechanics"
+    },
+    {
+      "label": "giveitemfromtarget",
+      "value": "giveitemfromtarget",
+      "type": "mechanics"
+    },
+    {
+      "label": "globalcooldown",
+      "value": "globalcooldown",
+      "type": "mechanics"
+    },
+    {
+      "label": "glow",
+      "value": "glow",
+      "type": "mechanics"
+    },
+    {
+      "label": "GoatRam",
+      "value": "GoatRam",
+      "type": "mechanics"
+    },
+    {
+      "label": "goto",
+      "value": "goto",
+      "type": "mechanics"
+    },
+    {
+      "label": "GuardianBeam",
+      "value": "GuardianBeam",
+      "type": "mechanics"
+    },
+    {
+      "label": "heal",
+      "value": "heal",
+      "type": "mechanics"
+    },
+    {
+      "label": "healpercent",
+      "value": "healpercent",
+      "type": "mechanics"
+    },
+    {
+      "label": "hide",
+      "value": "hide",
+      "type": "mechanics"
+    },
+    {
+      "label": "hit",
+      "value": "hit",
+      "type": "mechanics"
+    },
+    {
+      "label": "hologram",
+      "value": "hologram",
+      "type": "mechanics"
+    },
+    {
+      "label": "ignite",
+      "value": "ignite",
+      "type": "mechanics"
+    },
+    {
+      "label": "itemspray",
+      "value": "itemspray",
+      "type": "mechanics"
+    },
+    {
+      "label": "jsonmessage",
+      "value": "jsonmessage",
+      "type": "mechanics"
+    },
+    {
+      "label": "jump",
+      "value": "jump",
+      "type": "mechanics"
+    },
+    {
+      "label": "leap",
+      "value": "leap",
+      "type": "mechanics"
+    },
+    {
+      "label": "lightning",
+      "value": "lightning",
+      "type": "mechanics"
+    },
+    {
+      "label": "Log",
+      "value": "Log",
+      "type": "mechanics"
+    },
+    {
+      "label": "look",
+      "value": "look",
+      "type": "mechanics"
+    },
+    {
+      "label": "lunge",
+      "value": "lunge",
+      "type": "mechanics"
+    },
+    {
+      "label": "MatchRotation",
+      "value": "MatchRotation",
+      "type": "mechanics"
+    },
+    {
+      "label": "message",
+      "value": "message",
+      "type": "mechanics"
+    },
+    {
+      "label": "missile",
+      "value": "missile",
+      "type": "mechanics"
+    },
+    {
+      "label": "ModifyDamage",
+      "value": "ModifyDamage",
+      "type": "mechanics"
+    },
+    {
+      "label": "modifyglobalscore",
+      "value": "modifyglobalscore",
+      "type": "mechanics"
+    },
+    {
+      "label": "modifymobscore",
+      "value": "modifymobscore",
+      "type": "mechanics"
+    },
+    {
+      "label": "modifyprojectile",
+      "value": "modifyprojectile",
+      "type": "mechanics"
+    },
+    {
+      "label": "modifyscore",
+      "value": "modifyscore",
+      "type": "mechanics"
+    },
+    {
+      "label": "modifytargetscore",
+      "value": "modifytargetscore",
+      "type": "mechanics"
+    },
+    {
+      "label": "mount",
+      "value": "mount",
+      "type": "mechanics"
+    },
+    {
+      "label": "mountme",
+      "value": "mountme",
+      "type": "mechanics"
+    },
+    {
+      "label": "mounttarget",
+      "value": "mounttarget",
+      "type": "mechanics"
+    },
+    {
+      "label": "MovePin",
+      "value": "MovePin",
+      "type": "mechanics"
+    },
+    {
+      "label": "onattack",
+      "value": "onattack",
+      "type": "mechanics"
+    },
+    {
+      "label": "onblockbreak",
+      "value": "onblockbreak",
+      "type": "mechanics"
+    },
+    {
+      "label": "onblockplace",
+      "value": "onblockplace",
+      "type": "mechanics"
+    },
+    {
+      "label": "OnChat",
+      "value": "OnChat",
+      "type": "mechanics"
+    },
+    {
+      "label": "ondamaged",
+      "value": "ondamaged",
+      "type": "mechanics"
+    },
+    {
+      "label": "ondeath",
+      "value": "ondeath",
+      "type": "mechanics"
+    },
+    {
+      "label": "oninteract",
+      "value": "oninteract",
+      "type": "mechanics"
+    },
+    {
+      "label": "onjump",
+      "value": "onjump",
+      "type": "mechanics"
+    },
+    {
+      "label": "onshoot",
+      "value": "onshoot",
+      "type": "mechanics"
+    },
+    {
+      "label": "onswing",
+      "value": "onswing",
+      "type": "mechanics"
+    },
+    {
+      "label": "OpenCustomMenu",
+      "value": "OpenCustomMenu",
+      "type": "mechanics"
+    },
+    {
+      "label": "OpenTrades",
+      "value": "OpenTrades",
+      "type": "mechanics"
+    },
+    {
+      "label": "orbital",
+      "value": "orbital",
+      "type": "mechanics"
+    },
+    {
+      "label": "oxygen",
+      "value": "oxygen",
+      "type": "mechanics"
+    },
+    {
+      "label": "Particle",
+      "value": "Particle",
+      "type": "mechanics"
+    },
+    {
+      "label": "ParticleBox",
+      "value": "ParticleBox",
+      "type": "mechanics"
+    },
+    {
+      "label": "ParticleEquation",
+      "value": "ParticleEquation",
+      "type": "mechanics"
+    },
+    {
+      "label": "ParticleLine",
+      "value": "ParticleLine",
+      "type": "mechanics"
+    },
+    {
+      "label": "ParticleLineHelix",
+      "value": "ParticleLineHelix",
+      "type": "mechanics"
+    },
+    {
+      "label": "ParticleLineRing",
+      "value": "ParticleLineRing",
+      "type": "mechanics"
+    },
+    {
+      "label": "ParticleOrbital",
+      "value": "ParticleOrbital",
+      "type": "mechanics"
+    },
+    {
+      "label": "ParticleRing",
+      "value": "ParticleRing",
+      "type": "mechanics"
+    },
+    {
+      "label": "ParticleSphere",
+      "value": "ParticleSphere",
+      "type": "mechanics"
+    },
+    {
+      "label": "ParticleTornado",
+      "value": "ParticleTornado",
+      "type": "mechanics"
+    },
+    {
+      "label": "percentdamage",
+      "value": "percentdamage",
+      "type": "mechanics"
+    },
+    {
+      "label": "pickupitem",
+      "value": "pickupitem",
+      "type": "mechanics"
+    },
+    {
+      "label": "PlayAnimation",
+      "value": "PlayAnimation",
+      "type": "mechanics"
+    },
+    {
+      "label": "PlayBlockBreakSound",
+      "value": "PlayBlockBreakSound",
+      "type": "mechanics"
+    },
+    {
+      "label": "PlayBlockFallSound",
+      "value": "PlayBlockFallSound",
+      "type": "mechanics"
+    },
+    {
+      "label": "PlayBlockHitSound",
+      "value": "PlayBlockHitSound",
+      "type": "mechanics"
+    },
+    {
+      "label": "PlayBlockPlaceSound",
+      "value": "PlayBlockPlaceSound",
+      "type": "mechanics"
+    },
+    {
+      "label": "PlayBlockStepSound",
+      "value": "PlayBlockStepSound",
+      "type": "mechanics"
+    },
+    {
+      "label": "polygon",
+      "value": "polygon",
+      "type": "mechanics"
+    },
+    {
+      "label": "posearmorstand",
+      "value": "posearmorstand",
+      "type": "mechanics"
+    },
+    {
+      "label": "potion",
+      "value": "potion",
+      "type": "mechanics"
+    },
+    {
+      "label": "potionclear",
+      "value": "potionclear",
+      "type": "mechanics"
+    },
+    {
+      "label": "PrintParentTree",
+      "value": "PrintParentTree",
+      "type": "mechanics"
+    },
+    {
+      "label": "prison",
+      "value": "prison",
+      "type": "mechanics"
+    },
+    {
+      "label": "projectile",
+      "value": "projectile",
+      "type": "mechanics"
+    },
+    {
+      "label": "projectilevelocity",
+      "value": "projectilevelocity",
+      "type": "mechanics"
+    },
+    {
+      "label": "propel",
+      "value": "propel",
+      "type": "mechanics"
+    },
+    {
+      "label": "pull",
+      "value": "pull",
+      "type": "mechanics"
+    },
+    {
+      "label": "PushBlock",
+      "value": "PushBlock",
+      "type": "mechanics"
+    },
+    {
+      "label": "pushbutton",
+      "value": "pushbutton",
+      "type": "mechanics"
+    },
+    {
+      "label": "rally",
+      "value": "rally",
+      "type": "mechanics"
+    },
+    {
+      "label": "randommessage",
+      "value": "randommessage",
+      "type": "mechanics"
+    },
+    {
+      "label": "randomskill",
+      "value": "randomskill",
+      "type": "mechanics"
+    },
+    {
+      "label": "raytrace",
+      "value": "raytrace",
+      "type": "mechanics"
+    },
+    {
+      "label": "raytraceto",
+      "value": "raytraceto",
+      "type": "mechanics"
+    },
+    {
+      "label": "Recoil",
+      "value": "Recoil",
+      "type": "mechanics"
+    },
+    {
+      "label": "remount",
+      "value": "remount",
+      "type": "mechanics"
+    },
+    {
+      "label": "remove",
+      "value": "remove",
+      "type": "mechanics"
+    },
+    {
+      "label": "removehelditem",
+      "value": "removehelditem",
+      "type": "mechanics"
+    },
+    {
+      "label": "removeowner",
+      "value": "removeowner",
+      "type": "mechanics"
+    },
+    {
+      "label": "removetag",
+      "value": "removetag",
+      "type": "mechanics"
+    },
+    {
+      "label": "ResetAI",
+      "value": "ResetAI",
+      "type": "mechanics"
+    },
+    {
+      "label": "RotateTowards",
+      "value": "RotateTowards",
+      "type": "mechanics"
+    },
+    {
+      "label": "runaigoalselector",
+      "value": "runaigoalselector",
+      "type": "mechanics"
+    },
+    {
+      "label": "runaitargetselector",
+      "value": "runaitargetselector",
+      "type": "mechanics"
+    },
+    {
+      "label": "saddle",
+      "value": "saddle",
+      "type": "mechanics"
+    },
+    {
+      "label": "sendactionmessage",
+      "value": "sendactionmessage",
+      "type": "mechanics"
+    },
+    {
+      "label": "sendresourcepack",
+      "value": "sendresourcepack",
+      "type": "mechanics"
+    },
+    {
+      "label": "SendTitle",
+      "value": "SendTitle",
+      "type": "mechanics"
+    },
+    {
+      "label": "sendtoast",
+      "value": "sendtoast",
+      "type": "mechanics"
+    },
+    {
+      "label": "setai",
+      "value": "setai",
+      "type": "mechanics"
+    },
+    {
+      "label": "SetBlockOpen",
+      "value": "SetBlockOpen",
+      "type": "mechanics"
+    },
+    {
+      "label": "setblocktype",
+      "value": "setblocktype",
+      "type": "mechanics"
+    },
+    {
+      "label": "SetChunkForceLoaded",
+      "value": "SetChunkForceLoaded",
+      "type": "mechanics"
+    },
+    {
+      "label": "setcollidable",
+      "value": "setcollidable",
+      "type": "mechanics"
+    },
+    {
+      "label": "setDisplayEntityItem",
+      "value": "setDisplayEntityItem",
+      "type": "mechanics"
+    },
+    {
+      "label": "SetDragonPodium",
+      "value": "SetDragonPodium",
+      "type": "mechanics"
+    },
+    {
+      "label": "setFaction",
+      "value": "setFaction",
+      "type": "mechanics"
+    },
+    {
+      "label": "SetFlying",
+      "value": "SetFlying",
+      "type": "mechanics"
+    },
+    {
+      "label": "setgamemode",
+      "value": "setgamemode",
+      "type": "mechanics"
+    },
+    {
+      "label": "setgliding",
+      "value": "setgliding",
+      "type": "mechanics"
+    },
+    {
+      "label": "setglobalscore",
+      "value": "setglobalscore",
+      "type": "mechanics"
+    },
+    {
+      "label": "setgravity",
+      "value": "setgravity",
+      "type": "mechanics"
+    },
+    {
+      "label": "sethealth",
+      "value": "sethealth",
+      "type": "mechanics"
+    },
+    {
+      "label": "SetInteractionSize",
+      "value": "SetInteractionSize",
+      "type": "mechanics"
+    },
+    {
+      "label": "SetItemGroupCooldown",
+      "value": "SetItemGroupCooldown",
+      "type": "mechanics"
+    },
+    {
+      "label": "setleashholder",
+      "value": "setleashholder",
+      "type": "mechanics"
+    },
+    {
+      "label": "setlevel",
+      "value": "setlevel",
+      "type": "mechanics"
+    },
+    {
+      "label": "setmaterialcooldown",
+      "value": "setmaterialcooldown",
+      "type": "mechanics"
+    },
+    {
+      "label": "setmaxhealth",
+      "value": "setmaxhealth",
+      "type": "mechanics"
+    },
+    {
+      "label": "setmobcolor",
+      "value": "setmobcolor",
+      "type": "mechanics"
+    },
+    {
+      "label": "setmobscore",
+      "value": "setmobscore",
+      "type": "mechanics"
+    },
+    {
+      "label": "setname",
+      "value": "setname",
+      "type": "mechanics"
+    },
+    {
+      "label": "setnodamageticks",
+      "value": "setnodamageticks",
+      "type": "mechanics"
+    },
+    {
+      "label": "setowner",
+      "value": "setowner",
+      "type": "mechanics"
+    },
+    {
+      "label": "SetParent",
+      "value": "SetParent",
+      "type": "mechanics"
+    },
+    {
+      "label": "SetPathfindingMalus",
+      "value": "SetPathfindingMalus",
+      "type": "mechanics"
+    },
+    {
+      "label": "SetPitch",
+      "value": "SetPitch",
+      "type": "mechanics"
+    },
+    {
+      "label": "SetPose",
+      "value": "SetPose",
+      "type": "mechanics"
+    },
+    {
+      "label": "setprojectilebulletmodel",
+      "value": "setprojectilebulletmodel",
+      "type": "mechanics"
+    },
+    {
+      "label": "SetProjectileDirection",
+      "value": "SetProjectileDirection",
+      "type": "mechanics"
+    },
+    {
+      "label": "setRaiderCanJoinRaid",
+      "value": "setRaiderCanJoinRaid",
+      "type": "mechanics"
+    },
+    {
+      "label": "setraiderpatrolblock",
+      "value": "setraiderpatrolblock",
+      "type": "mechanics"
+    },
+    {
+      "label": "setraiderpatrolleader",
+      "value": "setraiderpatrolleader",
+      "type": "mechanics"
+    },
+    {
+      "label": "setrotation",
+      "value": "setrotation",
+      "type": "mechanics"
+    },
+    {
+      "label": "setscore",
+      "value": "setscore",
+      "type": "mechanics"
+    },
+    {
+      "label": "setskillcooldown",
+      "value": "setskillcooldown",
+      "type": "mechanics"
+    },
+    {
+      "label": "setspeed",
+      "value": "setspeed",
+      "type": "mechanics"
+    },
+    {
+      "label": "setstance",
+      "value": "setstance",
+      "type": "mechanics"
+    },
+    {
+      "label": "settarget",
+      "value": "settarget",
+      "type": "mechanics"
+    },
+    {
+      "label": "settargetscore",
+      "value": "settargetscore",
+      "type": "mechanics"
+    },
+    {
+      "label": "SetTextDisplay",
+      "value": "SetTextDisplay",
+      "type": "mechanics"
+    },
+    {
+      "label": "settonguetarget",
+      "value": "settonguetarget",
+      "type": "mechanics"
+    },
+    {
+      "label": "setvariable",
+      "value": "setvariable",
+      "type": "mechanics"
+    },
+    {
+      "label": "setvariablelocation",
+      "value": "setvariablelocation",
+      "type": "mechanics"
+    },
+    {
+      "label": "shield",
+      "value": "shield",
+      "type": "mechanics"
+    },
+    {
+      "label": "shieldbreak",
+      "value": "shieldbreak",
+      "type": "mechanics"
+    },
+    {
+      "label": "shieldpercent",
+      "value": "shieldpercent",
+      "type": "mechanics"
+    },
+    {
+      "label": "shoot",
+      "value": "shoot",
+      "type": "mechanics"
+    },
+    {
+      "label": "shootfireball",
+      "value": "shootfireball",
+      "type": "mechanics"
+    },
+    {
+      "label": "shootpotion",
+      "value": "shootpotion",
+      "type": "mechanics"
+    },
+    {
+      "label": "shootshulkerbullet",
+      "value": "shootshulkerbullet",
+      "type": "mechanics"
+    },
+    {
+      "label": "shootskull",
+      "value": "shootskull",
+      "type": "mechanics"
+    },
+    {
+      "label": "showentity",
+      "value": "showentity",
+      "type": "mechanics"
+    },
+    {
+      "label": "signal",
+      "value": "signal",
+      "type": "mechanics"
+    },
+    {
+      "label": "skill",
+      "value": "skill",
+      "type": "mechanics"
+    },
+    {
+      "label": "Skybox",
+      "value": "Skybox",
+      "type": "mechanics"
+    },
+    {
+      "label": "slash",
+      "value": "slash",
+      "type": "mechanics"
+    },
+    {
+      "label": "Smoke",
+      "value": "Smoke",
+      "type": "mechanics"
+    },
+    {
+      "label": "SmokeSwirl",
+      "value": "SmokeSwirl",
+      "type": "mechanics"
+    },
+    {
+      "label": "Sound",
+      "value": "Sound",
+      "type": "mechanics"
+    },
+    {
+      "label": "speak",
+      "value": "speak",
+      "type": "mechanics"
+    },
+    {
+      "label": "Spin",
+      "value": "Spin",
+      "type": "mechanics"
+    },
+    {
+      "label": "spring",
+      "value": "spring",
+      "type": "mechanics"
+    },
+    {
+      "label": "StatAura",
+      "value": "StatAura",
+      "type": "mechanics"
+    },
+    {
+      "label": "StealItem",
+      "value": "StealItem",
+      "type": "mechanics"
+    },
+    {
+      "label": "StopSound",
+      "value": "StopSound",
+      "type": "mechanics"
+    },
+    {
+      "label": "stopusingitem",
+      "value": "stopusingitem",
+      "type": "mechanics"
+    },
+    {
+      "label": "stun",
+      "value": "stun",
+      "type": "mechanics"
+    },
+    {
+      "label": "sudoskill",
+      "value": "sudoskill",
+      "type": "mechanics"
+    },
+    {
+      "label": "suicide",
+      "value": "suicide",
+      "type": "mechanics"
+    },
+    {
+      "label": "summon",
+      "value": "summon",
+      "type": "mechanics"
+    },
+    {
+      "label": "SummonAreaEffectCloud",
+      "value": "SummonAreaEffectCloud",
+      "type": "mechanics"
+    },
+    {
+      "label": "SummonFallingBlock",
+      "value": "SummonFallingBlock",
+      "type": "mechanics"
+    },
+    {
+      "label": "summonpassenger",
+      "value": "summonpassenger",
+      "type": "mechanics"
+    },
+    {
+      "label": "swap",
+      "value": "swap",
+      "type": "mechanics"
+    },
+    {
+      "label": "SwingOffhand",
+      "value": "SwingOffhand",
+      "type": "mechanics"
+    },
+    {
+      "label": "Switch",
+      "value": "Switch",
+      "type": "mechanics"
+    },
+    {
+      "label": "TakeExperienceLevels",
+      "value": "TakeExperienceLevels",
+      "type": "mechanics"
+    },
+    {
+      "label": "takeitem",
+      "value": "takeitem",
+      "type": "mechanics"
+    },
+    {
+      "label": "Taunt",
+      "value": "Taunt",
+      "type": "mechanics"
+    },
+    {
+      "label": "teleport",
+      "value": "teleport",
+      "type": "mechanics"
+    },
+    {
+      "label": "teleportin",
+      "value": "teleportin",
+      "type": "mechanics"
+    },
+    {
+      "label": "teleportto",
+      "value": "teleportto",
+      "type": "mechanics"
+    },
+    {
+      "label": "teleporty",
+      "value": "teleporty",
+      "type": "mechanics"
+    },
+    {
+      "label": "Terminable",
+      "value": "Terminable",
+      "type": "mechanics"
+    },
+    {
+      "label": "threat",
+      "value": "threat",
+      "type": "mechanics"
+    },
+    {
+      "label": "throw",
+      "value": "throw",
+      "type": "mechanics"
+    },
+    {
+      "label": "ThunderLevel",
+      "value": "ThunderLevel",
+      "type": "mechanics"
+    },
+    {
+      "label": "Time",
+      "value": "Time",
+      "type": "mechanics"
+    },
+    {
+      "label": "togglelever",
+      "value": "togglelever",
+      "type": "mechanics"
+    },
+    {
+      "label": "togglepiston",
+      "value": "togglepiston",
+      "type": "mechanics"
+    },
+    {
+      "label": "togglesitting",
+      "value": "togglesitting",
+      "type": "mechanics"
+    },
+    {
+      "label": "totem",
+      "value": "totem",
+      "type": "mechanics"
+    },
+    {
+      "label": "TotemOfUndying",
+      "value": "TotemOfUndying",
+      "type": "mechanics"
+    },
+    {
+      "label": "tracklocation",
+      "value": "tracklocation",
+      "type": "mechanics"
+    },
+    {
+      "label": "undisguise",
+      "value": "undisguise",
+      "type": "mechanics"
+    },
+    {
+      "label": "undopaste",
+      "value": "undopaste",
+      "type": "mechanics"
+    },
+    {
+      "label": "variableadd",
+      "value": "variableadd",
+      "type": "mechanics"
+    },
+    {
+      "label": "variablemath",
+      "value": "variablemath",
+      "type": "mechanics"
+    },
+    {
+      "label": "VariableMove",
+      "value": "VariableMove",
+      "type": "mechanics"
+    },
+    {
+      "label": "variableskill",
+      "value": "variableskill",
+      "type": "mechanics"
+    },
+    {
+      "label": "variablesubtract",
+      "value": "variablesubtract",
+      "type": "mechanics"
+    },
+    {
+      "label": "variableunset",
+      "value": "variableunset",
+      "type": "mechanics"
+    },
+    {
+      "label": "velocity",
+      "value": "velocity",
+      "type": "mechanics"
+    },
+    {
+      "label": "volley",
+      "value": "volley",
+      "type": "mechanics"
+    },
+    {
+      "label": "Wait",
+      "value": "Wait",
+      "type": "mechanics"
+    },
+    {
+      "label": "weather",
+      "value": "weather",
+      "type": "mechanics"
+    },
+    {
+      "label": "wolfsit",
+      "value": "wolfsit",
+      "type": "mechanics"
+    },
+    {
+      "label": "WorldEditReplace",
+      "value": "WorldEditReplace",
+      "type": "mechanics"
+    }
+  ],
+  "conditions": [
+    {
+      "label": "altitude",
+      "value": "altitude",
+      "type": "conditions"
+    },
+    {
+      "label": "biome",
+      "value": "biome",
+      "type": "conditions"
+    },
+    {
+      "label": "biometype",
+      "value": "biometype",
+      "type": "conditions"
+    },
+    {
+      "label": "blocking",
+      "value": "blocking",
+      "type": "conditions"
+    },
+    {
+      "label": "blocktype",
+      "value": "blocktype",
+      "type": "conditions"
+    },
+    {
+      "label": "BlockTypeInRadius",
+      "value": "BlockTypeInRadius",
+      "type": "conditions"
+    },
+    {
+      "label": "BoundingBoxesOverlap",
+      "value": "BoundingBoxesOverlap",
+      "type": "conditions"
+    },
+    {
+      "label": "bowtension",
+      "value": "bowtension",
+      "type": "conditions"
+    },
+    {
+      "label": "burning",
+      "value": "burning",
+      "type": "conditions"
+    },
+    {
+      "label": "chance",
+      "value": "chance",
+      "type": "conditions"
+    },
+    {
+      "label": "charged",
+      "value": "charged",
+      "type": "conditions"
+    },
+    {
+      "label": "children",
+      "value": "children",
+      "type": "conditions"
+    },
+    {
+      "label": "color",
+      "value": "color",
+      "type": "conditions"
+    },
+    {
+      "label": "CompareValues",
+      "value": "CompareValues",
+      "type": "conditions"
+    },
+    {
+      "label": "crouching",
+      "value": "crouching",
+      "type": "conditions"
+    },
+    {
+      "label": "cuboid",
+      "value": "cuboid",
+      "type": "conditions"
+    },
+    {
+      "label": "DamageAmount",
+      "value": "DamageAmount",
+      "type": "conditions"
+    },
+    {
+      "label": "DamageCause",
+      "value": "DamageCause",
+      "type": "conditions"
+    },
+    {
+      "label": "damagetag",
+      "value": "damagetag",
+      "type": "conditions"
+    },
+    {
+      "label": "dawn",
+      "value": "dawn",
+      "type": "conditions"
+    },
+    {
+      "label": "day",
+      "value": "day",
+      "type": "conditions"
+    },
+    {
+      "label": "dimension",
+      "value": "dimension",
+      "type": "conditions"
+    },
+    {
+      "label": "directionalvelocity",
+      "value": "directionalvelocity",
+      "type": "conditions"
+    },
+    {
+      "label": "distance",
+      "value": "distance",
+      "type": "conditions"
+    },
+    {
+      "label": "DistanceFromLocation",
+      "value": "DistanceFromLocation",
+      "type": "conditions"
+    },
+    {
+      "label": "DistanceFromPin",
+      "value": "DistanceFromPin",
+      "type": "conditions"
+    },
+    {
+      "label": "distancefromspawn",
+      "value": "distancefromspawn",
+      "type": "conditions"
+    },
+    {
+      "label": "distancefromtrackedlocation",
+      "value": "distancefromtrackedlocation",
+      "type": "conditions"
+    },
+    {
+      "label": "dusk",
+      "value": "dusk",
+      "type": "conditions"
+    },
+    {
+      "label": "EnchantingExperience",
+      "value": "EnchantingExperience",
+      "type": "conditions"
+    },
+    {
+      "label": "enchantingLevel",
+      "value": "enchantingLevel",
+      "type": "conditions"
+    },
+    {
+      "label": "EnderDragonAlive",
+      "value": "EnderDragonAlive",
+      "type": "conditions"
+    },
+    {
+      "label": "EnderDragonPhase",
+      "value": "EnderDragonPhase",
+      "type": "conditions"
+    },
+    {
+      "label": "EntityItemIsSimilar",
+      "value": "EntityItemIsSimilar",
+      "type": "conditions"
+    },
+    {
+      "label": "EntityItemType",
+      "value": "EntityItemType",
+      "type": "conditions"
+    },
+    {
+      "label": "EntityMaterialType",
+      "value": "EntityMaterialType",
+      "type": "conditions"
+    },
+    {
+      "label": "EntityType",
+      "value": "EntityType",
+      "type": "conditions"
+    },
+    {
+      "label": "faction",
+      "value": "faction",
+      "type": "conditions"
+    },
+    {
+      "label": "fallspeed",
+      "value": "fallspeed",
+      "type": "conditions"
+    },
+    {
+      "label": "fieldofview",
+      "value": "fieldofview",
+      "type": "conditions"
+    },
+    {
+      "label": "FoodLevel",
+      "value": "FoodLevel",
+      "type": "conditions"
+    },
+    {
+      "label": "FoodSaturation",
+      "value": "FoodSaturation",
+      "type": "conditions"
+    },
+    {
+      "label": "Gamemode",
+      "value": "Gamemode",
+      "type": "conditions"
+    },
+    {
+      "label": "gliding",
+      "value": "gliding",
+      "type": "conditions"
+    },
+    {
+      "label": "globalscore",
+      "value": "globalscore",
+      "type": "conditions"
+    },
+    {
+      "label": "hasai",
+      "value": "hasai",
+      "type": "conditions"
+    },
+    {
+      "label": "hasaura",
+      "value": "hasaura",
+      "type": "conditions"
+    },
+    {
+      "label": "hasaurastacks",
+      "value": "hasaurastacks",
+      "type": "conditions"
+    },
+    {
+      "label": "HasAuraType",
+      "value": "HasAuraType",
+      "type": "conditions"
+    },
+    {
+      "label": "hascurrency",
+      "value": "hascurrency",
+      "type": "conditions"
+    },
+    {
+      "label": "HasEnchantment",
+      "value": "HasEnchantment",
+      "type": "conditions"
+    },
+    {
+      "label": "HasFreeInventorySlot",
+      "value": "HasFreeInventorySlot",
+      "type": "conditions"
+    },
+    {
+      "label": "hasgravity",
+      "value": "hasgravity",
+      "type": "conditions"
+    },
+    {
+      "label": "hasItem",
+      "value": "hasItem",
+      "type": "conditions"
+    },
+    {
+      "label": "HasOffhand",
+      "value": "HasOffhand",
+      "type": "conditions"
+    },
+    {
+      "label": "hasowner",
+      "value": "hasowner",
+      "type": "conditions"
+    },
+    {
+      "label": "hasparent",
+      "value": "hasparent",
+      "type": "conditions"
+    },
+    {
+      "label": "hasPassenger",
+      "value": "hasPassenger",
+      "type": "conditions"
+    },
+    {
+      "label": "haspermission",
+      "value": "haspermission",
+      "type": "conditions"
+    },
+    {
+      "label": "haspotioneffect",
+      "value": "haspotioneffect",
+      "type": "conditions"
+    },
+    {
+      "label": "hastag",
+      "value": "hastag",
+      "type": "conditions"
+    },
+    {
+      "label": "health",
+      "value": "health",
+      "type": "conditions"
+    },
+    {
+      "label": "HealthPercent",
+      "value": "HealthPercent",
+      "type": "conditions"
+    },
+    {
+      "label": "height",
+      "value": "height",
+      "type": "conditions"
+    },
+    {
+      "label": "heightabove",
+      "value": "heightabove",
+      "type": "conditions"
+    },
+    {
+      "label": "heightbelow",
+      "value": "heightbelow",
+      "type": "conditions"
+    },
+    {
+      "label": "holding",
+      "value": "holding",
+      "type": "conditions"
+    },
+    {
+      "label": "InClaim",
+      "value": "InClaim",
+      "type": "conditions"
+    },
+    {
+      "label": "incombat",
+      "value": "incombat",
+      "type": "conditions"
+    },
+    {
+      "label": "InPinRegion",
+      "value": "InPinRegion",
+      "type": "conditions"
+    },
+    {
+      "label": "inside",
+      "value": "inside",
+      "type": "conditions"
+    },
+    {
+      "label": "isbaby",
+      "value": "isbaby",
+      "type": "conditions"
+    },
+    {
+      "label": "iscaster",
+      "value": "iscaster",
+      "type": "conditions"
+    },
+    {
+      "label": "ischild",
+      "value": "ischild",
+      "type": "conditions"
+    },
+    {
+      "label": "isClimbing",
+      "value": "isClimbing",
+      "type": "conditions"
+    },
+    {
+      "label": "IsCreeperPrimed",
+      "value": "IsCreeperPrimed",
+      "type": "conditions"
+    },
+    {
+      "label": "isflying",
+      "value": "isflying",
+      "type": "conditions"
+    },
+    {
+      "label": "isfrozen",
+      "value": "isfrozen",
+      "type": "conditions"
+    },
+    {
+      "label": "IsInSurvivalMode",
+      "value": "IsInSurvivalMode",
+      "type": "conditions"
+    },
+    {
+      "label": "IsInvulnerable",
+      "value": "IsInvulnerable",
+      "type": "conditions"
+    },
+    {
+      "label": "isleashed",
+      "value": "isleashed",
+      "type": "conditions"
+    },
+    {
+      "label": "isliving",
+      "value": "isliving",
+      "type": "conditions"
+    },
+    {
+      "label": "ismonster",
+      "value": "ismonster",
+      "type": "conditions"
+    },
+    {
+      "label": "isMythicMob",
+      "value": "isMythicMob",
+      "type": "conditions"
+    },
+    {
+      "label": "IsParent",
+      "value": "IsParent",
+      "type": "conditions"
+    },
+    {
+      "label": "IsParentAlive",
+      "value": "IsParentAlive",
+      "type": "conditions"
+    },
+    {
+      "label": "isplayer",
+      "value": "isplayer",
+      "type": "conditions"
+    },
+    {
+      "label": "isRaiderPatrolLeader",
+      "value": "isRaiderPatrolLeader",
+      "type": "conditions"
+    },
+    {
+      "label": "issaddled",
+      "value": "issaddled",
+      "type": "conditions"
+    },
+    {
+      "label": "IsSibling",
+      "value": "IsSibling",
+      "type": "conditions"
+    },
+    {
+      "label": "IsSkill",
+      "value": "IsSkill",
+      "type": "conditions"
+    },
+    {
+      "label": "IsTamed",
+      "value": "IsTamed",
+      "type": "conditions"
+    },
+    {
+      "label": "IsUsingSpyglass",
+      "value": "IsUsingSpyglass",
+      "type": "conditions"
+    },
+    {
+      "label": "ItemGroupOnCooldown",
+      "value": "ItemGroupOnCooldown",
+      "type": "conditions"
+    },
+    {
+      "label": "itemissimilar",
+      "value": "itemissimilar",
+      "type": "conditions"
+    },
+    {
+      "label": "itemrecharging",
+      "value": "itemrecharging",
+      "type": "conditions"
+    },
+    {
+      "label": "ItemType",
+      "value": "ItemType",
+      "type": "conditions"
+    },
+    {
+      "label": "lastdamagecause",
+      "value": "lastdamagecause",
+      "type": "conditions"
+    },
+    {
+      "label": "lastsignal",
+      "value": "lastsignal",
+      "type": "conditions"
+    },
+    {
+      "label": "level",
+      "value": "level",
+      "type": "conditions"
+    },
+    {
+      "label": "lightlevel",
+      "value": "lightlevel",
+      "type": "conditions"
+    },
+    {
+      "label": "lightlevelfromblocks",
+      "value": "lightlevelfromblocks",
+      "type": "conditions"
+    },
+    {
+      "label": "lineofsight",
+      "value": "lineofsight",
+      "type": "conditions"
+    },
+    {
+      "label": "lineofsightfromorigin",
+      "value": "lineofsightfromorigin",
+      "type": "conditions"
+    },
+    {
+      "label": "LivingInRadius",
+      "value": "LivingInRadius",
+      "type": "conditions"
+    },
+    {
+      "label": "localdifficulty",
+      "value": "localdifficulty",
+      "type": "conditions"
+    },
+    {
+      "label": "LookingAt",
+      "value": "LookingAt",
+      "type": "conditions"
+    },
+    {
+      "label": "lunarphase",
+      "value": "lunarphase",
+      "type": "conditions"
+    },
+    {
+      "label": "MaterialIsOnCooldown",
+      "value": "MaterialIsOnCooldown",
+      "type": "conditions"
+    },
+    {
+      "label": "MetaskillCondition",
+      "value": "MetaskillCondition",
+      "type": "conditions"
+    },
+    {
+      "label": "mobsinchunk",
+      "value": "mobsinchunk",
+      "type": "conditions"
+    },
+    {
+      "label": "mobsinradius",
+      "value": "mobsinradius",
+      "type": "conditions"
+    },
+    {
+      "label": "mobsinworld",
+      "value": "mobsinworld",
+      "type": "conditions"
+    },
+    {
+      "label": "mobsize",
+      "value": "mobsize",
+      "type": "conditions"
+    },
+    {
+      "label": "MobsNearOrigin",
+      "value": "MobsNearOrigin",
+      "type": "conditions"
+    },
+    {
+      "label": "Moist",
+      "value": "Moist",
+      "type": "conditions"
+    },
+    {
+      "label": "moisturelevel",
+      "value": "moisturelevel",
+      "type": "conditions"
+    },
+    {
+      "label": "motionx",
+      "value": "motionx",
+      "type": "conditions"
+    },
+    {
+      "label": "motiony",
+      "value": "motiony",
+      "type": "conditions"
+    },
+    {
+      "label": "motionz",
+      "value": "motionz",
+      "type": "conditions"
+    },
+    {
+      "label": "mounted",
+      "value": "mounted",
+      "type": "conditions"
+    },
+    {
+      "label": "moving",
+      "value": "moving",
+      "type": "conditions"
+    },
+    {
+      "label": "mythicmobtype",
+      "value": "mythicmobtype",
+      "type": "conditions"
+    },
+    {
+      "label": "mythicpack",
+      "value": "mythicpack",
+      "type": "conditions"
+    },
+    {
+      "label": "MythicPackVersion",
+      "value": "MythicPackVersion",
+      "type": "conditions"
+    },
+    {
+      "label": "MythicPackVersionGreater",
+      "value": "MythicPackVersionGreater",
+      "type": "conditions"
+    },
+    {
+      "label": "name",
+      "value": "name",
+      "type": "conditions"
+    },
+    {
+      "label": "nearClaim",
+      "value": "nearClaim",
+      "type": "conditions"
+    },
+    {
+      "label": "night",
+      "value": "night",
+      "type": "conditions"
+    },
+    {
+      "label": "notinregion",
+      "value": "notinregion",
+      "type": "conditions"
+    },
+    {
+      "label": "offgcd",
+      "value": "offgcd",
+      "type": "conditions"
+    },
+    {
+      "label": "onblock",
+      "value": "onblock",
+      "type": "conditions"
+    },
+    {
+      "label": "onground",
+      "value": "onground",
+      "type": "conditions"
+    },
+    {
+      "label": "OriginDistanceFromPin",
+      "value": "OriginDistanceFromPin",
+      "type": "conditions"
+    },
+    {
+      "label": "OriginLocation",
+      "value": "OriginLocation",
+      "type": "conditions"
+    },
+    {
+      "label": "outside",
+      "value": "outside",
+      "type": "conditions"
+    },
+    {
+      "label": "owner",
+      "value": "owner",
+      "type": "conditions"
+    },
+    {
+      "label": "ownerisonline",
+      "value": "ownerisonline",
+      "type": "conditions"
+    },
+    {
+      "label": "pitch",
+      "value": "pitch",
+      "type": "conditions"
+    },
+    {
+      "label": "playerkills",
+      "value": "playerkills",
+      "type": "conditions"
+    },
+    {
+      "label": "playernotwithin",
+      "value": "playernotwithin",
+      "type": "conditions"
+    },
+    {
+      "label": "playersinradius",
+      "value": "playersinradius",
+      "type": "conditions"
+    },
+    {
+      "label": "playersinworld",
+      "value": "playersinworld",
+      "type": "conditions"
+    },
+    {
+      "label": "playersonline",
+      "value": "playersonline",
+      "type": "conditions"
+    },
+    {
+      "label": "playerwithin",
+      "value": "playerwithin",
+      "type": "conditions"
+    },
+    {
+      "label": "plugin",
+      "value": "plugin",
+      "type": "conditions"
+    },
+    {
+      "label": "premium",
+      "value": "premium",
+      "type": "conditions"
+    },
+    {
+      "label": "ProjectileHasEnded",
+      "value": "ProjectileHasEnded",
+      "type": "conditions"
+    },
+    {
+      "label": "raining",
+      "value": "raining",
+      "type": "conditions"
+    },
+    {
+      "label": "region",
+      "value": "region",
+      "type": "conditions"
+    },
+    {
+      "label": "samefaction",
+      "value": "samefaction",
+      "type": "conditions"
+    },
+    {
+      "label": "score",
+      "value": "score",
+      "type": "conditions"
+    },
+    {
+      "label": "ServerIsPaper",
+      "value": "ServerIsPaper",
+      "type": "conditions"
+    },
+    {
+      "label": "servernmsversion",
+      "value": "servernmsversion",
+      "type": "conditions"
+    },
+    {
+      "label": "serverversion",
+      "value": "serverversion",
+      "type": "conditions"
+    },
+    {
+      "label": "ServerVersionAfterOrEqual",
+      "value": "ServerVersionAfterOrEqual",
+      "type": "conditions"
+    },
+    {
+      "label": "ServerVersionBefore",
+      "value": "ServerVersionBefore",
+      "type": "conditions"
+    },
+    {
+      "label": "Size",
+      "value": "Size",
+      "type": "conditions"
+    },
+    {
+      "label": "skilloncooldown",
+      "value": "skilloncooldown",
+      "type": "conditions"
+    },
+    {
+      "label": "SpawnReason",
+      "value": "SpawnReason",
+      "type": "conditions"
+    },
+    {
+      "label": "Sprinting",
+      "value": "Sprinting",
+      "type": "conditions"
+    },
+    {
+      "label": "stance",
+      "value": "stance",
+      "type": "conditions"
+    },
+    {
+      "label": "StringEmpty",
+      "value": "StringEmpty",
+      "type": "conditions"
+    },
+    {
+      "label": "stringequals",
+      "value": "stringequals",
+      "type": "conditions"
+    },
+    {
+      "label": "StringNotEmpty",
+      "value": "StringNotEmpty",
+      "type": "conditions"
+    },
+    {
+      "label": "structure",
+      "value": "structure",
+      "type": "conditions"
+    },
+    {
+      "label": "sunny",
+      "value": "sunny",
+      "type": "conditions"
+    },
+    {
+      "label": "targetinlineofsight",
+      "value": "targetinlineofsight",
+      "type": "conditions"
+    },
+    {
+      "label": "targetnotinlineofsight",
+      "value": "targetnotinlineofsight",
+      "type": "conditions"
+    },
+    {
+      "label": "targetnotwithin",
+      "value": "targetnotwithin",
+      "type": "conditions"
+    },
+    {
+      "label": "targets",
+      "value": "targets",
+      "type": "conditions"
+    },
+    {
+      "label": "targetwithin",
+      "value": "targetwithin",
+      "type": "conditions"
+    },
+    {
+      "label": "TemplateType",
+      "value": "TemplateType",
+      "type": "conditions"
+    },
+    {
+      "label": "thundering",
+      "value": "thundering",
+      "type": "conditions"
+    },
+    {
+      "label": "TriggerBlockType",
+      "value": "TriggerBlockType",
+      "type": "conditions"
+    },
+    {
+      "label": "TriggerItemType",
+      "value": "TriggerItemType",
+      "type": "conditions"
+    },
+    {
+      "label": "VariableContains",
+      "value": "VariableContains",
+      "type": "conditions"
+    },
+    {
+      "label": "variableequals",
+      "value": "variableequals",
+      "type": "conditions"
+    },
+    {
+      "label": "variableinrange",
+      "value": "variableinrange",
+      "type": "conditions"
+    },
+    {
+      "label": "variableisset",
+      "value": "variableisset",
+      "type": "conditions"
+    },
+    {
+      "label": "vehicleisdead",
+      "value": "vehicleisdead",
+      "type": "conditions"
+    },
+    {
+      "label": "Velocity",
+      "value": "Velocity",
+      "type": "conditions"
+    },
+    {
+      "label": "wearing",
+      "value": "wearing",
+      "type": "conditions"
+    },
+    {
+      "label": "world",
+      "value": "world",
+      "type": "conditions"
+    },
+    {
+      "label": "worldtime",
+      "value": "worldtime",
+      "type": "conditions"
+    },
+    {
+      "label": "Xdiff",
+      "value": "Xdiff",
+      "type": "conditions"
+    },
+    {
+      "label": "yaw",
+      "value": "yaw",
+      "type": "conditions"
+    },
+    {
+      "label": "ydiff",
+      "value": "ydiff",
+      "type": "conditions"
+    },
+    {
+      "label": "Zdiff",
+      "value": "Zdiff",
+      "type": "conditions"
+    }
+  ],
+  "targeters": [
+    {
+      "label": "BlocksInChunk",
+      "value": "BlocksInChunk",
+      "type": "targeters"
+    },
+    {
+      "label": "BlocksInPinRegion",
+      "value": "BlocksInPinRegion",
+      "type": "targeters"
+    },
+    {
+      "label": "BlocksInRadius",
+      "value": "BlocksInRadius",
+      "type": "targeters"
+    },
+    {
+      "label": "BlocksNearOrigin",
+      "value": "BlocksNearOrigin",
+      "type": "targeters"
+    },
+    {
+      "label": "BlockVein",
+      "value": "BlockVein",
+      "type": "targeters"
+    },
+    {
+      "label": "CasterSpawnLocation",
+      "value": "CasterSpawnLocation",
+      "type": "targeters"
+    },
+    {
+      "label": "Children",
+      "value": "Children",
+      "type": "targeters"
+    },
+    {
+      "label": "ChunksInWERegion",
+      "value": "ChunksInWERegion",
+      "type": "targeters"
+    },
+    {
+      "label": "Cone",
+      "value": "Cone",
+      "type": "targeters"
+    },
+    {
+      "label": "EntitiesInRadius",
+      "value": "EntitiesInRadius",
+      "type": "targeters"
+    },
+    {
+      "label": "EntitiesInRing",
+      "value": "EntitiesInRing",
+      "type": "targeters"
+    },
+    {
+      "label": "EntitiesInRingNearOrigin",
+      "value": "EntitiesInRingNearOrigin",
+      "type": "targeters"
+    },
+    {
+      "label": "EntitiesNearOrigin",
+      "value": "EntitiesNearOrigin",
+      "type": "targeters"
+    },
+    {
+      "label": "Father",
+      "value": "Father",
+      "type": "targeters"
+    },
+    {
+      "label": "FloorOfTargets",
+      "value": "FloorOfTargets",
+      "type": "targeters"
+    },
+    {
+      "label": "Forward",
+      "value": "Forward",
+      "type": "targeters"
+    },
+    {
+      "label": "ForwardWall",
+      "value": "ForwardWall",
+      "type": "targeters"
+    },
+    {
+      "label": "HighestBlock",
+      "value": "HighestBlock",
+      "type": "targeters"
+    },
+    {
+      "label": "InteractionLastAttacker",
+      "value": "InteractionLastAttacker",
+      "type": "targeters"
+    },
+    {
+      "label": "InteractionLastInteract",
+      "value": "InteractionLastInteract",
+      "type": "targeters"
+    },
+    {
+      "label": "ItemsInRadius",
+      "value": "ItemsInRadius",
+      "type": "targeters"
+    },
+    {
+      "label": "ItemsNearOrigin",
+      "value": "ItemsNearOrigin",
+      "type": "targeters"
+    },
+    {
+      "label": "Line",
+      "value": "Line",
+      "type": "targeters"
+    },
+    {
+      "label": "LivingInCone",
+      "value": "LivingInCone",
+      "type": "targeters"
+    },
+    {
+      "label": "LivingInLine",
+      "value": "LivingInLine",
+      "type": "targeters"
+    },
+    {
+      "label": "LivingInWorld",
+      "value": "LivingInWorld",
+      "type": "targeters"
+    },
+    {
+      "label": "LivingNearTargetLocation",
+      "value": "LivingNearTargetLocation",
+      "type": "targeters"
+    },
+    {
+      "label": "Location",
+      "value": "Location",
+      "type": "targeters"
+    },
+    {
+      "label": "LocationsOfTargets",
+      "value": "LocationsOfTargets",
+      "type": "targeters"
+    },
+    {
+      "label": "MobsInRadius",
+      "value": "MobsInRadius",
+      "type": "targeters"
+    },
+    {
+      "label": "MobsNearOrigin",
+      "value": "MobsNearOrigin",
+      "type": "targeters"
+    },
+    {
+      "label": "Mother",
+      "value": "Mother",
+      "type": "targeters"
+    },
+    {
+      "label": "Mount",
+      "value": "Mount",
+      "type": "targeters"
+    },
+    {
+      "label": "NearestPlayer",
+      "value": "NearestPlayer",
+      "type": "targeters"
+    },
+    {
+      "label": "NearestStructure",
+      "value": "NearestStructure",
+      "type": "targeters"
+    },
+    {
+      "label": "None",
+      "value": "None",
+      "type": "targeters"
+    },
+    {
+      "label": "NotLivingNearOrigin",
+      "value": "NotLivingNearOrigin",
+      "type": "targeters"
+    },
+    {
+      "label": "ObstructingBlock",
+      "value": "ObstructingBlock",
+      "type": "targeters"
+    },
+    {
+      "label": "Origin",
+      "value": "Origin",
+      "type": "targeters"
+    },
+    {
+      "label": "Owner",
+      "value": "Owner",
+      "type": "targeters"
+    },
+    {
+      "label": "Ownerlocation",
+      "value": "Ownerlocation",
+      "type": "targeters"
+    },
+    {
+      "label": "Parent",
+      "value": "Parent",
+      "type": "targeters"
+    },
+    {
+      "label": "ParentLocation",
+      "value": "ParentLocation",
+      "type": "targeters"
+    },
+    {
+      "label": "Passenger",
+      "value": "Passenger",
+      "type": "targeters"
+    },
+    {
+      "label": "Pin",
+      "value": "Pin",
+      "type": "targeters"
+    },
+    {
+      "label": "PlayerByName",
+      "value": "PlayerByName",
+      "type": "targeters"
+    },
+    {
+      "label": "PlayerLocationByName",
+      "value": "PlayerLocationByName",
+      "type": "targeters"
+    },
+    {
+      "label": "PlayerLocationsInRadius",
+      "value": "PlayerLocationsInRadius",
+      "type": "targeters"
+    },
+    {
+      "label": "PlayersInRadius",
+      "value": "PlayersInRadius",
+      "type": "targeters"
+    },
+    {
+      "label": "PlayersInRing",
+      "value": "PlayersInRing",
+      "type": "targeters"
+    },
+    {
+      "label": "PlayersInWorld",
+      "value": "PlayersInWorld",
+      "type": "targeters"
+    },
+    {
+      "label": "PlayersNearOrigin",
+      "value": "PlayersNearOrigin",
+      "type": "targeters"
+    },
+    {
+      "label": "PlayersNearTargetLocations",
+      "value": "PlayersNearTargetLocations",
+      "type": "targeters"
+    },
+    {
+      "label": "PlayersOnServer",
+      "value": "PlayersOnServer",
+      "type": "targeters"
+    },
+    {
+      "label": "ProjectileForward",
+      "value": "ProjectileForward",
+      "type": "targeters"
+    },
+    {
+      "label": "RandomLocationsNearCaster",
+      "value": "RandomLocationsNearCaster",
+      "type": "targeters"
+    },
+    {
+      "label": "RandomLocationsNearOrigin",
+      "value": "RandomLocationsNearOrigin",
+      "type": "targeters"
+    },
+    {
+      "label": "RandomLocationsNearTargets",
+      "value": "RandomLocationsNearTargets",
+      "type": "targeters"
+    },
+    {
+      "label": "RandomRingPoint",
+      "value": "RandomRingPoint",
+      "type": "targeters"
+    },
+    {
+      "label": "RandomThreatTarget",
+      "value": "RandomThreatTarget",
+      "type": "targeters"
+    },
+    {
+      "label": "RandomThreatTargetLocation",
+      "value": "RandomThreatTargetLocation",
+      "type": "targeters"
+    },
+    {
+      "label": "Rectangle",
+      "value": "Rectangle",
+      "type": "targeters"
+    },
+    {
+      "label": "Region",
+      "value": "Region",
+      "type": "targeters"
+    },
+    {
+      "label": "Ring",
+      "value": "Ring",
+      "type": "targeters"
+    },
+    {
+      "label": "RingAroundOrigin",
+      "value": "RingAroundOrigin",
+      "type": "targeters"
+    },
+    {
+      "label": "Self",
+      "value": "Self",
+      "type": "targeters"
+    },
+    {
+      "label": "SelfEyeLocation",
+      "value": "SelfEyeLocation",
+      "type": "targeters"
+    },
+    {
+      "label": "SelfLocation",
+      "value": "SelfLocation",
+      "type": "targeters"
+    },
+    {
+      "label": "Siblings",
+      "value": "Siblings",
+      "type": "targeters"
+    },
+    {
+      "label": "Spawners",
+      "value": "Spawners",
+      "type": "targeters"
+    },
+    {
+      "label": "SpawnLocation",
+      "value": "SpawnLocation",
+      "type": "targeters"
+    },
+    {
+      "label": "Sphere",
+      "value": "Sphere",
+      "type": "targeters"
+    },
+    {
+      "label": "Target",
+      "value": "Target",
+      "type": "targeters"
+    },
+    {
+      "label": "TargetBlock",
+      "value": "TargetBlock",
+      "type": "targeters"
+    },
+    {
+      "label": "TargetedLocation",
+      "value": "TargetedLocation",
+      "type": "targeters"
+    },
+    {
+      "label": "TargetedTarget",
+      "value": "TargetedTarget",
+      "type": "targeters"
+    },
+    {
+      "label": "TargetLocation",
+      "value": "TargetLocation",
+      "type": "targeters"
+    },
+    {
+      "label": "TargetPredictedLocation",
+      "value": "TargetPredictedLocation",
+      "type": "targeters"
+    },
+    {
+      "label": "ThreatTable",
+      "value": "ThreatTable",
+      "type": "targeters"
+    },
+    {
+      "label": "ThreatTablePlayers",
+      "value": "ThreatTablePlayers",
+      "type": "targeters"
+    },
+    {
+      "label": "TrackedLocation",
+      "value": "TrackedLocation",
+      "type": "targeters"
+    },
+    {
+      "label": "TrackedPlayers",
+      "value": "TrackedPlayers",
+      "type": "targeters"
+    },
+    {
+      "label": "Trigger",
+      "value": "Trigger",
+      "type": "targeters"
+    },
+    {
+      "label": "TriggerLocation",
+      "value": "TriggerLocation",
+      "type": "targeters"
+    },
+    {
+      "label": "UniqueIdentifier",
+      "value": "UniqueIdentifier",
+      "type": "targeters"
+    },
+    {
+      "label": "VariableLocation",
+      "value": "VariableLocation",
+      "type": "targeters"
+    },
+    {
+      "label": "Vehicle",
+      "value": "Vehicle",
+      "type": "targeters"
+    },
+    {
+      "label": "WolfOwner",
+      "value": "WolfOwner",
+      "type": "targeters"
+    }
+  ],
+  "triggers": [
+    {
+      "label": "onAttack",
+      "value": "onAttack",
+      "type": "triggers"
+    },
+    {
+      "label": "onBowHit",
+      "value": "onBowHit",
+      "type": "triggers"
+    },
+    {
+      "label": "onBreed",
+      "value": "onBreed",
+      "type": "triggers"
+    },
+    {
+      "label": "onBucket",
+      "value": "onBucket",
+      "type": "triggers"
+    },
+    {
+      "label": "onChangeTarget",
+      "value": "onChangeTarget",
+      "type": "triggers"
+    },
+    {
+      "label": "onChangeWorld",
+      "value": "onChangeWorld",
+      "type": "triggers"
+    },
+    {
+      "label": "onCombat",
+      "value": "onCombat",
+      "type": "triggers"
+    },
+    {
+      "label": "onCreeperCharge",
+      "value": "onCreeperCharge",
+      "type": "triggers"
+    },
+    {
+      "label": "onDamaged",
+      "value": "onDamaged",
+      "type": "triggers"
+    },
+    {
+      "label": "onDeath",
+      "value": "onDeath",
+      "type": "triggers"
+    },
+    {
+      "label": "onDespawn",
+      "value": "onDespawn",
+      "type": "triggers"
+    },
+    {
+      "label": "onDismounted",
+      "value": "onDismounted",
+      "type": "triggers"
+    },
+    {
+      "label": "onDropCombat",
+      "value": "onDropCombat",
+      "type": "triggers"
+    },
+    {
+      "label": "onEnterCombat",
+      "value": "onEnterCombat",
+      "type": "triggers"
+    },
+    {
+      "label": "onExplode",
+      "value": "onExplode",
+      "type": "triggers"
+    },
+    {
+      "label": "onHear",
+      "value": "onHear",
+      "type": "triggers"
+    },
+    {
+      "label": "onInteract",
+      "value": "onInteract",
+      "type": "triggers"
+    },
+    {
+      "label": "onLoad",
+      "value": "onLoad",
+      "type": "triggers"
+    },
+    {
+      "label": "onPlayerKill",
+      "value": "onPlayerKill",
+      "type": "triggers"
+    },
+    {
+      "label": "onPrime",
+      "value": "onPrime",
+      "type": "triggers"
+    },
+    {
+      "label": "onProjectileHit",
+      "value": "onProjectileHit",
+      "type": "triggers"
+    },
+    {
+      "label": "onProjectileLand",
+      "value": "onProjectileLand",
+      "type": "triggers"
+    },
+    {
+      "label": "onReady",
+      "value": "onReady",
+      "type": "triggers"
+    },
+    {
+      "label": "onShoot",
+      "value": "onShoot",
+      "type": "triggers"
+    },
+    {
+      "label": "onSignal",
+      "value": "onSignal",
+      "type": "triggers"
+    },
+    {
+      "label": "onSkillDamage",
+      "value": "onSkillDamage",
+      "type": "triggers"
+    },
+    {
+      "label": "onSpawn",
+      "value": "onSpawn",
+      "type": "triggers"
+    },
+    {
+      "label": "onSpawnOrLoad",
+      "value": "onSpawnOrLoad",
+      "type": "triggers"
+    },
+    {
+      "label": "onTame",
+      "value": "onTame",
+      "type": "triggers"
+    },
+    {
+      "label": "onTeleport",
+      "value": "onTeleport",
+      "type": "triggers"
+    },
+    {
+      "label": "onTimer",
+      "value": "onTimer",
+      "type": "triggers"
+    },
+    {
+      "label": "onTrade",
+      "value": "onTrade",
+      "type": "triggers"
+    }
+  ],
+  "updatedAt": 1765920307204
+}

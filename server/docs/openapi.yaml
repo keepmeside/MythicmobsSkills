@@ -1,0 +1,434 @@
+openapi: 3.0.0
+info:
+  title: MythicMobs AI Generator API
+  version: 1.0.0
+  description: API for generating MythicMobs YAML configurations using AI
+  contact:
+    name: API Support
+    email: support@mythicmobs.ai
+
+servers:
+  - url: http://localhost:5000
+    description: Development server
+  - url: https://api.mythicmobs.ai
+    description: Production server
+
+tags:
+  - name: Generation
+    description: Skill and mob generation endpoints
+  - name: Learning
+    description: Feedback and learning system
+  - name: Analytics
+    description: Analytics and statistics
+  - name: Dictionary
+    description: Dictionary and reference data
+
+paths:
+  /api/mythic/generate:
+    post:
+      summary: Generate MythicMobs YAML
+      description: Generate skill or mob YAML configuration using AI
+      tags:
+        - Generation
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/GenerationRequest'
+            examples:
+              skill:
+                summary: Generate a skill
+                value:
+                  mode: skill
+                  skill_name: Fireball
+                  mechanic_input: projectile with damage
+                  qualityMode: balanced
+              mob:
+                summary: Generate a mob
+                value:
+                  mode: mob
+                  mob_name: FireZombie
+                  mob_type: ZOMBIE
+                  mob_health: 100
+      responses:
+        '200':
+          description: Generation successful
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/GenerationResponse'
+        '400':
+          description: Invalid input
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+        '429':
+          description: Rate limit exceeded
+        '500':
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+
+  /api/mythic/review:
+    post:
+      summary: Submit feedback for learning
+      description: Submit user feedback to improve AI generation quality
+      tags:
+        - Learning
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ReviewRequest'
+      responses:
+        '200':
+          description: Feedback stored successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                  message:
+                    type: string
+        '400':
+          description: Invalid input
+        '500':
+          description: Internal server error
+
+  /api/mythic/dictionary:
+    get:
+      summary: Get dictionary
+      description: Retrieve MythicMobs dictionary/reference data
+      tags:
+        - Dictionary
+      responses:
+        '200':
+          description: Dictionary data
+          content:
+            application/json:
+              schema:
+                type: object
+        '404':
+          description: Dictionary not found
+
+  /api/analytics/stats:
+    get:
+      summary: Get overall statistics
+      description: Get analytics statistics for a time range
+      tags:
+        - Analytics
+      parameters:
+        - name: timeRange
+          in: query
+          schema:
+            type: string
+            enum: [1d, 7d, 30d]
+            default: 7d
+          description: Time range for statistics
+      responses:
+        '200':
+          description: Statistics data
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/StatsResponse'
+
+  /api/analytics/generations:
+    get:
+      summary: Get generation history
+      description: Get paginated generation history
+      tags:
+        - Analytics
+      parameters:
+        - name: limit
+          in: query
+          schema:
+            type: integer
+            default: 50
+        - name: offset
+          in: query
+          schema:
+            type: integer
+            default: 0
+        - name: timeRange
+          in: query
+          schema:
+            type: string
+            enum: [1d, 7d, 30d]
+            default: 7d
+      responses:
+        '200':
+          description: Generation history
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  total:
+                    type: integer
+                  limit:
+                    type: integer
+                  offset:
+                    type: integer
+                  data:
+                    type: array
+                    items:
+                      type: object
+
+  /api/analytics/popular-skills:
+    get:
+      summary: Get popular skills
+      description: Get list of most popular generated skills
+      tags:
+        - Analytics
+      parameters:
+        - name: limit
+          in: query
+          schema:
+            type: integer
+            default: 10
+      responses:
+        '200':
+          description: Popular skills list
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    type: array
+                    items:
+                      type: object
+
+  /api/analytics/errors:
+    get:
+      summary: Get common errors
+      description: Get list of common errors
+      tags:
+        - Analytics
+      parameters:
+        - name: limit
+          in: query
+          schema:
+            type: integer
+            default: 10
+        - name: timeRange
+          in: query
+          schema:
+            type: string
+            enum: [1d, 7d, 30d]
+            default: 7d
+      responses:
+        '200':
+          description: Common errors list
+          content:
+            application/json:
+              schema:
+                type: object
+
+  /api/analytics/models:
+    get:
+      summary: Get model performance
+      description: Get performance statistics for different models
+      tags:
+        - Analytics
+      parameters:
+        - name: timeRange
+          in: query
+          schema:
+            type: string
+            enum: [1d, 7d, 30d]
+            default: 7d
+      responses:
+        '200':
+          description: Model performance data
+          content:
+            application/json:
+              schema:
+                type: object
+
+  /api/analytics/feedback:
+    post:
+      summary: Track user feedback
+      description: Track user feedback for a generation
+      tags:
+        - Analytics
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - generationId
+                - userScore
+              properties:
+                generationId:
+                  type: integer
+                userScore:
+                  type: integer
+                  minimum: 1
+                  maximum: 10
+                feedbackText:
+                  type: string
+                wasEdited:
+                  type: boolean
+      responses:
+        '200':
+          description: Feedback tracked successfully
+        '400':
+          description: Invalid input
+
+components:
+  schemas:
+    GenerationRequest:
+      type: object
+      properties:
+        mode:
+          type: string
+          enum: [auto, skill, mob, both]
+          default: auto
+        freeform:
+          type: string
+          maxLength: 2000
+        skill_name:
+          type: string
+          maxLength: 100
+        conditions_input:
+          type: string
+          maxLength: 1000
+        mechanic_input:
+          type: string
+          maxLength: 2000
+        effect_input:
+          type: string
+          maxLength: 2000
+        damage_input:
+          type: string
+          maxLength: 1000
+        cooldown:
+          type: string
+          default: '0'
+        range:
+          type: string
+          default: '0'
+        target:
+          type: string
+        mob_name:
+          type: string
+          maxLength: 100
+        mob_type:
+          type: string
+        mob_health:
+          type: string
+        mob_damage:
+          type: string
+        qualityMode:
+          type: string
+          enum: [fast, balanced, quality]
+          default: balanced
+        rag:
+          type: object
+          properties:
+            topK:
+              type: integer
+              default: 8
+            maxCharsPerDoc:
+              type: integer
+              default: 1100
+            maxTotalChars:
+              type: integer
+              default: 7000
+            refreshWiki:
+              type: boolean
+              default: false
+
+    GenerationResponse:
+      type: object
+      properties:
+        intent:
+          type: string
+        models:
+          type: object
+        wikiSources:
+          type: array
+          items:
+            type: object
+        outputs:
+          type: object
+          properties:
+            skillYaml:
+              type: string
+            mobYaml:
+              type: string
+            yamlFixed:
+              type: string
+            fixReport:
+              type: object
+            evaluation:
+              type: object
+        warnings:
+          type: array
+          items:
+            type: string
+        assumptions:
+          type: array
+        debug_info:
+          type: object
+
+    ReviewRequest:
+      type: object
+      properties:
+        skillName:
+          type: string
+        userFeedback:
+          type: string
+        query:
+          type: string
+        generatedYaml:
+          type: string
+        score:
+          type: integer
+
+    StatsResponse:
+      type: object
+      properties:
+        timeRange:
+          type: string
+        totalGenerations:
+          type: integer
+        successRate:
+          type: object
+        avgGenerationTime:
+          type: number
+        avgUserScore:
+          type: number
+        topModels:
+          type: array
+        topSkills:
+          type: array
+        commonErrors:
+          type: array
+
+    ErrorResponse:
+      type: object
+      properties:
+        error:
+          type: string
+        message:
+          type: string
+        details:
+          type: object
+        requestId:
+          type: string
+
+
+
+

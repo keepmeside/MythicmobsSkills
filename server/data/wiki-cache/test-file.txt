@@ -1,0 +1,2 @@
+This is a test file for MCP Filesystem integration.
+Query: mythicmobs skills

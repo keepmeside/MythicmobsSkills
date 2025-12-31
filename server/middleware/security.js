@@ -1,0 +1,50 @@
+/**
+ * Security middleware for Express app
+ */
+
+const helmet = require('helmet');
+
+/**
+ * Setup security headers and middleware
+ * @param {Express} app - Express application instance
+ */
+function setupSecurity(app) {
+  // Helmet for security headers
+  app.use(helmet({
+    contentSecurityPolicy: {
+      directives: {
+        defaultSrc: ["'self'"],
+        styleSrc: ["'self'", "'unsafe-inline'"],
+        scriptSrc: ["'self'"],
+        imgSrc: ["'self'", "data:", "https:"],
+        connectSrc: ["'self'"],
+        fontSrc: ["'self'", "data:"],
+        objectSrc: ["'none'"],
+        mediaSrc: ["'self'"],
+        frameSrc: ["'none'"]
+      }
+    },
+    hsts: {
+      maxAge: 31536000, // 1 year
+      includeSubDomains: true,
+      preload: true
+    },
+    noSniff: true,
+    xssFilter: true,
+    frameguard: {
+      action: 'deny'
+    }
+  }));
+  
+  // Remove sensitive headers
+  app.use((req, res, next) => {
+    res.removeHeader('X-Powered-By');
+    next();
+  });
+}
+
+module.exports = { setupSecurity };
+
+
+
+
